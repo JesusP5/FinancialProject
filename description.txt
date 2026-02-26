@@ -1,0 +1,9 @@
+Aplicación para manejar de mejor forma mis finanzas con la intención de crear una logíca que me ayude
+a administrar mis finanzas de mejor manera.
+
+El enfoque de la aplicación sera crear una interfaz sencilla que me ayude a administrar de mejor manera 
+mis finanzas creando una aplicación que me permita guardar mis tarjetas, los montos iniciales,
+ahorros, ingresos, egresos, diferentes tipos de gastos, debito, credito, efectivo. Esto con la intención
+de tener una mejor salud financiera mostrando de forma clara los ingresos y permitiendome ajustarla a 
+mis necesidades o las necesidades de las personas
+

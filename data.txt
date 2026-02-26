@@ -1,0 +1,22 @@
+Requerimientos funcionales
+
+- Almacenar la información de las tarjetas
+- Ver información de cada tarjeta:
+    - Información general
+    - Ingresos registrados
+    - Egresos registrados
+    - Actualizar información
+- Registro de gastos extra mensuales:
+    - Estos se pueden asignar a cada tarjeta
+- Devolver información general de todas las tarjetas
+- Implementación futura almacenar ingresos mensuales: (salario, otros)
+
+
+Estructura de bases de datos
+
+Bases de datos necesarias:
+Tartejas credito
+Tarjetas debito
+Movimientos
+Apartados
+
